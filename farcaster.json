@@ -1,0 +1,26 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "ECC Simplicity",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_a50f4131-7091-42ab-8a7f-7b6bb2be742a-KrolwhyDnrrwsJiCSsfJWq8ahTWUfe",
+    "homeUrl": "https://joined-joined-657.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_a50f4131-7091-42ab-8a7f-7b6bb2be742a-KrolwhyDnrrwsJiCSsfJWq8ahTWUfe",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "ECC Simplicity",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_a50f4131-7091-42ab-8a7f-7b6bb2be742a-KrolwhyDnrrwsJiCSsfJWq8ahTWUfe"
+  },
+  "baseBuilder": {
+    "allowedAddresses": [
+      ""
+    ]
+  }
+}
